@@ -1,6 +1,10 @@
 # Super Agent
 
-多用户私人助理工作台。Swift Mac 与 React Native Android 控制端通过云端服务派活，用户自己的 Mac 执行 Codex/Grok、操作浏览器并按需使用云端记忆。
+从 Mac 或 Android 手机发出任务，回到工作台看执行进度、回答追问、验收产物。云端负责分派，用户自己的 Mac 负责运行 Codex、Grok 和浏览器操作。
+
+**[下载预览版](https://github.com/ximing/super-agent/releases)** · [先看工作台图集](https://ximing.ren/works/super-agent/) · [当前实现范围](docs/implementation-status.md)
+
+需要控制端和一台运行 Worker 的 Mac。下方的云端 API 地址用于客户端连接。
 
 已发布 [v0.2.1-preview.1](https://github.com/ximing/super-agent/releases/tag/v0.2.1-preview.1)，包含Mac、Android、便携Worker与校验和。API 已部署到 `https://super-agent.aimo.plus`。Mac 0.2.0云包升级旧钥匙串时发现无窗口问题，release notes已提示；0.2.1/build5补丁已公开发布，精确云包已安装并实际看到窗口、等待上限提示及工作台，替代有风险的0.2.0 Mac包，Android/服务端/Worker不受影响。
 
